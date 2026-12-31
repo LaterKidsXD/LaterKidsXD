@@ -8,7 +8,7 @@ I combine finance with AI and statistical analysis, and I build tools that check
 
 ## Finance and quantitative analysis
 
-- **Alpha vs. Beta Audits** (Python, statsmodels): CAPM regressions testing whether the returns of ARKK and Apple came from alpha or market exposure. Across 2,927 trading days, ARKK had a beta of 1.57 and an annual alpha of −2.0% versus the S&P 500, which was not statistically different from zero.
+- [**Alpha vs. Beta Audits**](https://github.com/LaterKidsXD/capm-alpha-audits) (Python, statsmodels): CAPM regressions testing whether the returns of ARKK and Apple came from alpha or market exposure. Across 2,927 trading days, ARKK had a beta of 1.57 and an annual alpha of −2.0% versus the S&P 500, which was not statistically different from zero.
 - **SEC Equity Research Tool** (Python, SEC EDGAR, SQLite): built with AI coding agents to pull company financials from SEC filings and run a daily stock screen, with every figure traced back to its filing.
 
 I'm a member of the UNC Charlotte Investment Club, where I contributed research on EMCOR Group (NYSE: EME) for a team stock pitch. The Securities Industry Essentials (SIE) exam is in progress.
